@@ -1,7 +1,5 @@
 # DatabasePro
 
-Versione 1.0.0.
-
 Applicazione desktop per la gestione di database SQLite cifrati, con
 tabelle e colonne definibili dall'utente, allegati cifrati, undo e redo,
 importazione ed esportazione CSV.
