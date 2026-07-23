@@ -1,0 +1,132 @@
+.data-grid-wrapper {
+  flex: 1;
+  overflow: auto;
+  padding: 0 16px 16px;
+}
+
+.data-grid {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: 16px;
+}
+
+.data-grid thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--bg-base);
+  text-align: left;
+  padding: 10px 14px;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-tertiary);
+  border-bottom: 1px solid var(--border-default);
+  white-space: nowrap;
+}
+
+.col-type-tag {
+  margin-left: 6px;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: var(--bg-surface-hover);
+  color: var(--text-tertiary);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.col-renaming {
+  padding: 5px 8px !important;
+}
+
+.col-renaming input {
+  width: 100%;
+  padding: 4px 7px;
+  background: var(--bg-inset);
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: none;
+}
+
+.col-renaming input:focus {
+  outline: none;
+}
+
+.data-grid tbody tr {
+  transition: background 0.1s var(--ease);
+}
+
+.data-grid tbody tr:hover {
+  background: var(--bg-surface);
+}
+
+.data-grid tbody td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+  max-width: 320px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.col-id {
+  color: var(--text-disabled);
+  width: 56px;
+  font-variant-numeric: tabular-nums;
+}
+
+.cell-text {
+  color: var(--text-primary);
+}
+
+.cell-empty {
+  color: var(--text-disabled);
+}
+
+.cell-file-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 16px;
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cell-file-link:hover {
+  text-decoration: underline;
+}
+
+.col-actions {
+  width: 76px;
+  text-align: right;
+}
+
+.row-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity 0.1s var(--ease);
+}
+
+.data-grid tbody tr:hover .row-actions {
+  opacity: 1;
+}
+
+.row-action-delete:hover {
+  background: var(--danger-surface);
+  color: var(--danger);
+}

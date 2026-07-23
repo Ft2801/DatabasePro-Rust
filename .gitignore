@@ -1,0 +1,30 @@
+# Dipendenze
+node_modules/
+src-tauri/target/
+
+# Build artifacts
+dist/
+src-tauri/gen/schemas/
+
+# Coverage
+coverage/
+src-tauri/coverage/
+*.lcov
+
+# File di sistema
+.DS_Store
+Thumbs.db
+
+# File temporanei dell'editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Log
+*.log
+npm-debug.log*
+
+# File generati
+src-tauri/WixTools/

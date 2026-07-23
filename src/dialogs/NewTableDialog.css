@@ -1,0 +1,32 @@
+.column-draft-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.column-draft-row {
+  display: grid;
+  grid-template-columns: 1fr 130px auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.column-draft-row input,
+.column-draft-row select {
+  padding: 8px 10px;
+  background: var(--bg-inset);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+}
+
+.column-draft-row input:focus,
+.column-draft-row select:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+
+.column-draft-add {
+  margin-top: 10px;
+  align-self: flex-start;
+}

@@ -1,0 +1,64 @@
+.date-field-row {
+  display: flex;
+  gap: 8px;
+}
+
+.date-field-row input {
+  flex: 1;
+}
+
+.file-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.file-field-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.file-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  background: var(--bg-inset);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+.file-chip svg {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.file-chip span {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.file-chip button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+}
+
+.file-chip button:hover {
+  background: var(--danger-surface);
+  color: var(--danger);
+}
+
+.file-field-add {
+  align-self: flex-start;
+}

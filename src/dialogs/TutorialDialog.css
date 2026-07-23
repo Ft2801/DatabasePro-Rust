@@ -1,0 +1,38 @@
+.tutorial-content {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.tutorial-section h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.tutorial-section ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tutorial-section li {
+  position: relative;
+  padding-left: 14px;
+  font-size: 15.5px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.tutorial-section li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--text-disabled);
+}
